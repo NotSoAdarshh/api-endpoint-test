@@ -16,6 +16,8 @@ app.get('/', (req, res) => {
     { id: 9, first_name: "Iver", last_name: "Fratson", email: "ifratson8@drupal.org", gender: "Male" },
     { id: 10, first_name: "Seana", last_name: "Paoletti", email: "spaoletti9@ox.ac.uk", gender: "Female" }
   ]);
+
+  res.status(204).end(); // Closes the request with no content shown in the browser
 });
 
 app.listen(PORT, () => {
