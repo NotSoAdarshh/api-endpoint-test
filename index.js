@@ -1,10 +1,10 @@
 import express from 'express';
 
 const app = express();
-const PORT = 5050;
+const PORT = process.env.PORT || 5050;
 
 app.get('/', (req, res) => {
-  console.log([
+  const data = [
     { id: 1, first_name: "Steffie", last_name: "Ecles", email: "secles0@google.co.uk", gender: "Female" },
     { id: 2, first_name: "Eldon", last_name: "Yglesia", email: "eyglesia1@hostgator.com", gender: "Male" },
     { id: 3, first_name: "Suzie", last_name: "Slavin", email: "sslavin2@ca.gov", gender: "Female" },
@@ -15,11 +15,22 @@ app.get('/', (req, res) => {
     { id: 8, first_name: "Krystalle", last_name: "Kochel", email: "kkochel7@opensource.org", gender: "Female" },
     { id: 9, first_name: "Iver", last_name: "Fratson", email: "ifratson8@drupal.org", gender: "Male" },
     { id: 10, first_name: "Seana", last_name: "Paoletti", email: "spaoletti9@ox.ac.uk", gender: "Female" }
-  ]);
+  ];
 
-  res.status(204).end(); // Closes the request with no content shown in the browser
+  // Sends a blank page that logs the data in the browser's DevTools console
+  res.send(`
+    <!DOCTYPE html>
+    <html>
+      <head><title>API Data</title></head>
+      <body>
+        <script>
+          console.log(${JSON.stringify(data)});
+        </script>
+      </body>
+    </html>
+  `);
 });
 
 app.listen(PORT, () => {
-  console.log(`The app is listening at http://localhost:${PORT}`);
+  console.log(`The app is listening on port ${PORT}`);
 });
