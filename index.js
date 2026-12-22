@@ -4,7 +4,7 @@ const app = express();
 const PORT = 5050;
 
 app.get('/', (req, res) => {
-  res.json([
+  console.log([
     { id: 1, first_name: "Steffie", last_name: "Ecles", email: "secles0@google.co.uk", gender: "Female" },
     { id: 2, first_name: "Eldon", last_name: "Yglesia", email: "eyglesia1@hostgator.com", gender: "Male" },
     { id: 3, first_name: "Suzie", last_name: "Slavin", email: "sslavin2@ca.gov", gender: "Female" },
