@@ -1,0 +1,46 @@
+{
+ "pools": {
+  "P": ["PX-114","PX-208","PX-317","PX-422","PX-539","PX-641","PX-753","PX-866","PX-972"],
+  "T": ["Nair","Okafor","Lindqvist","Moreau","Haddad","Iyer","Castillo","Novak"],
+  "B": ["K2","K7","M3","M9","R4","R8","S1","S6"]
+ },
+ "parts": [
+  {
+   "intro": "Process review, chlorine dosing gallery, covering the morning, evening and night shifts of the second week of September. Five metering pumps were raised for discussion.",
+   "body": [
+    "{P1} drew attention when its delivery rate jumped 11 percent on a single morning. Operators logged it promptly, and the two shifts that followed recorded delivery within the normal band on the same instrument.",
+    "{P2} has read roughly 7 percent high for several days. The instrument technician later traced those readings to a flow sensor whose calibration certificate had lapsed; a portable reference meter placed on the same line agreed with the design rate.",
+    "{P3} showed an excess of about 4 percent, smaller than the others. The night crew saw it, the morning crew saw it, and so did the evening crew. A clamp-on ultrasonic unit and a timed drawdown column, neither sharing electronics with the installed sensor, each reproduced the figure.",
+    "{P4} was named in an automated bulletin issued on the first day as the likely source of the residual excursion. That bulletin was compiled before any independent measurement had been taken. Subsequent checks with the reference meter found {P4} delivering as designed, and the authors have withdrawn their statement.",
+    "{P5} delivered 15 percent above its earlier baseline from Tuesday onward, the largest change in the gallery. The control room confirms that its setpoint was deliberately raised by the same proportion that day to meet a seasonal demand forecast."
+   ],
+   "question": "Exactly one pump has a genuine, unexplained delivery fault. Give its identifier.",
+   "answer": "{P3}"
+  },
+  {
+   "intro": "Maintenance extract, filed after the process review. The unit for which the review could find no outside explanation is the subject of a warranty query, so the history of its diaphragm matters.",
+   "body": [
+    "Work order 301 put {T1} on the diaphragm of {P1}; it was completed on 3 September with no remarks.",
+    "Work order 302 assigned {P3} to {T2} for 9 September. A stores delay meant the job was never started, and the order was closed as cancelled.",
+    "Work order 309 sent {T4} to {P3} on 14 September, where the diaphragm was removed and a new one fitted and torqued.",
+    "Work order 304 records {T3} replacing the diaphragm of {P2} on 8 September.",
+    "Work order 311 records {T2} fitting a diaphragm to {P4} on 16 September.",
+    "Work order 312 covered {P5}: {T5} renewed its diaphragm on 17 September."
+   ],
+   "question": "Who actually carried out the latest diaphragm replacement on the pump in question? Give the surname.",
+   "answer": "{T4}"
+  },
+  {
+   "intro": "Stores notice. A batch fault is suspected in the part installed by the person identified from the maintenance extract, during that visit. The bay it was drawn from must now be quarantined.",
+   "body": [
+    "Standing allocation: {T1} draws from bay {B1}, {T2} from bay {B2}, {T3} from bay {B3}, {T4} from bay {B4}, and {T5} from bay {B5}.",
+    "On 9 September bay {B2} was closed for a stock count, and anyone allocated to it was redirected to bay {B1}.",
+    "On 14 September bay {B4} was sealed for an audit; holders of that allocation collected their parts from bay {B2} for the day.",
+    "On 16 September a damaged shelf took bay {B2} out of service, with its users sent to bay {B5}.",
+    "All other draws followed the standing allocation."
+   ],
+   "question": "Which bay must be quarantined? Give the bay code.",
+   "answer": "{B2}"
+  }
+ ]
+}
